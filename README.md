@@ -1,17 +1,28 @@
-# React + Vite
+# 🏎️ Ferrari Veb Ilovasi
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ushbu loyiha Ferrari avtomobillari dunyosiga bag'ishlangan zamonaviy, interaktiv va yuqori tezlikda ishlovchi frontend veb-ilovadir. Ilova foydalanuvchilarga afsonaviy sport avtomobillari haqida to'liq ma'lumot olish, ularning texnik xususiyatlarini o'rganish va yuqori sifatli dizayndan bahramand bo'lish imkonini beradi.
 
-Currently, two official plugins are available:
+## ✨ Asosiy xususiyatlar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Zamonaviy UI/UX Dizayn:** Ferrari brendiga xos bo'lgan premium va zamonaviy ko'rinish.
+- **Responsivlik (Moslashuvchanlik):** Barcha turdagi qurilmalar (mobil, planshet va kompyuter) uchun to'liq moslashtirilgan.
+- **Dinamik Ma'lumotlar:** Avtomobillar katalogi, texnik parametrlar va galereya.
+- **Tezkor Ishlash:** Optimallashtirilgan kod va eng so'nggi frontend texnologiyalari yordamida tezkor yuklanish.
 
-## React Compiler
+## 🛠️ Foydalanilgan Texnologiyalar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Loyiha quyidagi zamonaviy texnologiyalar yordamida qurilgan:
 
-## Expanding the ESLint configuration
+- **Framework / Kutubxona:** [React.js](https://reactjs.org/) / [Next.js](https://nextjs.org/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/) 
+- **Quruvchi vosita (Build Tool):** [Vite](https://vitejs.dev/)
+- **Versiyalarni boshqarish:** Git & GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# ferrari
+## 🚀 Loyihani mahalliy (local) muhitda ishga tushirish
+
+Loyihani o'z kompyuteringizda ishga tushirish uchun quyidagi qadamlarni bajaring:
+
+### 1. Repozitoriyni yuklab olish (Clone)
+Terminalingizni oching va quyidagi buyruqni kiriting:
+```bash
+git clone https://github.com/SizningUsername/ferrari-project.git
